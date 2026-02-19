@@ -4,10 +4,14 @@ public class PlannerRunner {
     public static void main(String[] args) {
 
         // Create a new student
-        Student jada = new Student();
+        Student jada = new Student(identifier);
 
         // Gets the student's choice until the student exits
-        jada.getChoice();
+        jada.getChoice(identifier);
+        runChoice
+        
+
 
     }
 }
+
